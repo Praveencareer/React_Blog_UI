@@ -63,42 +63,6 @@ The website contains the following technology categories:
 4. Cyber Security
 5. Artificial Intelligence (AI)
 
-## ⚙️ Installation and Setup
-
-Follow these steps to run the project locally.
-
-**1. Clone the repository**
-
-```bash
-git clone <your-repository-link>
-```
-
-**2. Navigate to the project directory**
-
-```bash
-cd responsive-blog-website
-```
-
-**3. Install dependencies**
-
-```bash
-npm install
-```
-
-**4. Install React Router DOM**
-
-```bash
-npm install react-router-dom
-```
-
-**5. Start the development server**
-
-```bash
-npm run dev
-```
-
-Open the local URL displayed in your terminal to view the application.
-
 ## 💡 Concepts Practiced
 
 Through this project, I practiced and improved my understanding of:
